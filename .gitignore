@@ -1,0 +1,21 @@
+# dados gerados (reproduziveis via src/synthetic/generate_retail_panel.py)
+data/synthetic/*.parquet
+data/synthetic/*.npy
+data/synthetic/*.csv
+
+# python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# modelos treinados
+*.pkl
+*.joblib
+
+# OS
+.DS_Store
+Thumbs.db
