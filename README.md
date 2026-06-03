@@ -5,9 +5,9 @@
 > elasticity (correcting the bias that fools naive analysis), and recommends the
 > discount that maximizes profit while accounting for the cost of dead stock.
 
+[![CI](https://github.com/asafetex/retail-markdown-optimization/actions/workflows/ci.yml/badge.svg)](https://github.com/asafetex/retail-markdown-optimization/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11+-blue)](.)
-[![Tests](https://img.shields.io/badge/tests-18%20passing-green)](.)
-[![Code style](https://img.shields.io/badge/style-typed%20%2B%20docstrings-blue)](.)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ![Executive dashboard](docs/images/00_executive_dashboard.png)
 
@@ -147,3 +147,7 @@ retail-markdown-optimization/
 ## Stack
 
 `Python` · `pandas` · `numpy` · `scikit-learn` · `matplotlib` · `pytest`
+
+## License
+
+Released under the [MIT License](LICENSE).
